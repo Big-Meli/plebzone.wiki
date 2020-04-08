@@ -1,3 +1,5 @@
+### [Home](https://github.com/Big-Meli/plebzone/wiki)
+
 ### Commands 
 (What they are, do and how to use them)
 * [Economy](https://github.com/Big-Meli/plebzone/wiki/economy-commands)
