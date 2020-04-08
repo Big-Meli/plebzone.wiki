@@ -1,0 +1,2 @@
+# Clans Commands
+##### The commands for clans page will not show or tell you what clans is but rather attempt to explain how to use the commands correctly first time! For an explanation of what the clans plugin is/does for plebzone, please see [this page](https://github.com/Big-Meli/plebzone/wiki/clans) 
