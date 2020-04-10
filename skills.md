@@ -21,13 +21,16 @@ Berry Bushes, Berries, Cactus, Hay, Wheat, Wheat seeds, Carrots, Potatoes, Melon
     * As you upgrade this skill, the amount of drops that come from you breaking a block classed as farmable (see above) will increase
 * Flora Haste
     * Don't let the name fool you, flora haste increases the speed at which you break farmable blocks (see above). This is independent of the affected drops and so you can end up breaking very fast and making a large profit!
+* Tending to Crops
+    * Although the name of this sill is tend to crops, when levelled up enough, this could mean that you barely have to! This skill decreases the amount of time that crops take to grow when you're around. Maybe they like you!
 * Scavenger
     * Scavenger is a passive ability which allows you to randomly pick up small farmable things (such as seeds) from things like when you craft items from wood. Perhaps there are small farming things still on that wood..
 * Quality Reputation
     * The more you increase this skill, the more you can for selling your farmable items to the shop! This doesn't carry over to villagers however.. but maybe you could use your profits to buy some emeralds?
-* Tend to Crops
-    * Although the name of this sill is tend to crops, when levelled up enough, this could mean that you barely have to! This skill decreases the amount of time that crops take to grow when you're around. Maybe they like you!
-* 
+* Nutrition Synthesis
+    * What does it sound like? This stat will increase how much hunger is sated each time you eat a farmable food. Maybe if you get it high enough, just one raw potatoe could feed you for a day!
+* Skill Bonus
+    * You will see this skill at the end of every other skill. What boosting it does is increase the amount of skill points given when farming things!
 ***
 ### PVE
 ***
