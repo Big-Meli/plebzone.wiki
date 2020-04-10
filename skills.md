@@ -6,7 +6,34 @@
 * [Farming](https://github.com/Big-Meli/plebzone/wiki/skills#farming)
 * [PVE](https://github.com/Big-Meli/plebzone/wiki/skills#pve)
 * [Craftsman](https://github.com/Big-Meli/plebzone/wiki/skills#craftsman)
-* [Force]((https://github.com/Big-Meli/plebzone/wiki/skills#force)
-* [redacted](https://github.com/Big-Meli/plebzone/wiki/skills#nope-not-here)
+* [Force](https://github.com/Big-Meli/plebzone/wiki/skills#force)
+* [REDACTED](nothing-here)
 ***
 ### Farming
+#### Farmable Blocks/items
+* Berry Bushes
+* Berries
+* Cactus
+* Wheat
+* Wheat seeds
+* Carrots
+* Potatoes
+* Melon
+* Melon Seeds
+* Pumpkin
+* Pumpkin Seeds
+* Sugar Cane
+
+#### Skills
+* Manual Labour
+    * As you upgrade this skill, the amount of drops that come from you breaking a block classed as farmable (see above) will increase
+***
+### PVE
+***
+### Craftsman
+***
+### Force
+***
+### Nothing Here
+It would seem that you came looking for information on the redacted part of the skills plugin however, there's nothing here ¯\_(ツ)_/¯
+***
