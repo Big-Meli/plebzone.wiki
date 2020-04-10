@@ -10,19 +10,11 @@
 * [REDACTED](nothing-here)
 ***
 ### Farming
-#### Farmable Blocks/items
-* Berry Bushes
-* Berries
-* Cactus
-* Wheat
-* Wheat seeds
-* Carrots
-* Potatoes
-* Melon
-* Melon Seeds
-* Pumpkin
-* Pumpkin Seeds
-* Sugar Cane
+<details><summary>Farmable Blocks/items</summary>
+<p>
+Berry Bushes, Berries, Cactus, Hay, Wheat, Wheat seeds, Carrots, Potatoes, Melon Block, Melon Seeds, Pumpkin Block, Pumpkin Seeds, Sugar Cane, Netherwart Block, Netherwart
+</p>
+</details>
 
 #### Skills
 * Manual Labour
