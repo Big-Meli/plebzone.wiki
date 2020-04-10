@@ -7,7 +7,7 @@
 * [PVE](https://github.com/Big-Meli/plebzone/wiki/skills#pve)
 * [Craftsman](https://github.com/Big-Meli/plebzone/wiki/skills#craftsman)
 * [Force](https://github.com/Big-Meli/plebzone/wiki/skills#force)
-* [REDACTED](nothing-here)
+* [REDACTED](https://github.com/Big-Meli/plebzone/wiki/skills#nothing-here)
 ***
 ### Farming
 <details><summary>Farmable Blocks/items</summary>
