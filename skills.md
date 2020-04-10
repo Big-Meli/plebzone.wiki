@@ -27,6 +27,7 @@ Berry Bushes, Berries, Cactus, Hay, Wheat, Wheat seeds, Carrots, Potatoes, Melon
     * The more you increase this skill, the more you can for selling your farmable items to the shop! This doesn't carry over to villagers however.. but maybe you could use your profits to buy some emeralds?
 * Tend to Crops
     * Although the name of this sill is tend to crops, when levelled up enough, this could mean that you barely have to! This skill decreases the amount of time that crops take to grow when you're around. Maybe they like you!
+* 
 ***
 ### PVE
 ***
